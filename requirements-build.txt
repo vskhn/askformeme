@@ -1,0 +1,6 @@
+# Зависимости только для локальной сборки индекса (scrape.py + build_index.py).
+# На сервере НЕ нужны — там бот работает на готовом data/index.json.
+-r requirements.txt
+easyocr==1.7.2
+pillow==12.2.0
+certifi==2026.6.17

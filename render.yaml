@@ -1,0 +1,13 @@
+# Конфиг для Render (https://render.com). Бесплатный веб-сервис.
+# Render сам читает этот файл при создании сервиса из репозитория.
+services:
+  - type: web
+    name: askformeme-bot
+    runtime: python
+    plan: free
+    region: frankfurt
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false   # значение задаётся вручную в дашборде Render (секрет)
